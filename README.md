@@ -1,98 +1,78 @@
-<div align="center">
-
-<img src="./assets/banner.svg" alt="DevGoblin: Hi, I'm Thibault. Sites that run. Servers that hold." width="100%" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&pause=1200&color=111111&center=true&vCenter=true&width=620&lines=Thibault+Pouch+aka+Pandorian;Software+engineering+student+%40+Epitech;I+build+web+apps%2C+games+and+infra;Freelance+in+Barcelona+and+remote" alt="Typing animation" />
+<p>
+<a href="https://devgoblin.fr/en">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-night.svg" />
+    <img src="./assets/banner-day.svg" width="100%" alt="Hi, I'm Thibault. I build websites and keep them running. A goblin works at his desk, next to a window on Barcelona." />
+  </picture>
 </a>
+</p>
 
-</div>
+I'm a full-stack and DevOps developer, in my 4th year at **Epitech**, in Barcelona this year. I like to take care of the whole journey: the code, the server and the launch.
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+I freelance as **[DevGoblin](https://devgoblin.fr/en)**: websites and online shops, internal tools, hosting and deployment, for small businesses and startups. I also build a game with **CrowMate**, a team of Epitech classmates. When I'm not coding, I take photos or run a D&D table.
 
-<img src="./assets/tag-about.svg" alt="About me" />
+**[See my website](https://devgoblin.fr/en)** &nbsp;&nbsp; **[Book a call](https://cal.devgoblin.fr/tpouch/meet)** &nbsp;&nbsp; **[Write to me](mailto:contact@devgoblin.fr)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/thibault-pouch-16a675223)** &nbsp;&nbsp; **[Instagram](https://www.instagram.com/iam.thibault_/)**
 
-Fourth-year student at **Epitech** (Grande Ecole programme), passionate about software development and technological innovation.
+## Projects
 
-I work on the whole chain, from the interface to the server that hosts it. I like self-hosted, CLI-first tooling, clean architecture and documentation that explains *why*, not only *what*.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://etabli.lab.devgoblin.fr/"><img src="./assets/projects/etabli.webp" width="100%" alt="Établi, the website of a fictional joiner" /></a>
+      <h3>Établi</h3>
+      <p>A joiner's website, its online quote request and the space where they follow their clients. Try it without signing up.</p>
+      <p><a href="https://etabli.lab.devgoblin.fr/">Try the demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Tpouch/EpiWork"><img src="./assets/projects/epiwork.webp" width="100%" alt="EpiWork, a live workshop session with the class map" /></a>
+      <h3>EpiWork</h3>
+      <p>Live workshops for the Epitech Hub: the host sees where each student is and answers requests for help.</p>
+      <p>React, Express, Prisma, SQLite. <a href="https://github.com/Tpouch/EpiWork">See the code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Tpouch/aqa-app"><img src="./assets/projects/aqa.webp" width="100%" alt="AQA, the weekly air quality report of a bedroom" /></a>
+      <h3>AQA</h3>
+      <p>The website of an ESP32 station that measures the air in a room, with a weekly report and phone alerts.</p>
+      <p>React, Fastify, TypeScript, SQLite. <a href="https://github.com/Tpouch/aqa-app">See the code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://devgoblin.fr/en/projets/quantum-freight"><img src="./assets/projects/quantum-freight.webp" width="100%" alt="Quantum Freight, a cargo route with five stops" /></a>
+      <h3>Quantum Freight</h3>
+      <p>For Star Citizen haulers: it works out the route and says at every stop what to unload, then what to load.</p>
+      <p>React, Fastify, PostgreSQL, WebSocket. <a href="https://devgoblin.fr/en/projets/quantum-freight">See the project</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://devgoblin.fr/en/projets/blackstats"><img src="./assets/projects/blackstats.webp" width="100%" alt="BlackStats, an online poker table with six players" /></a>
+      <h3>BlackStats</h3>
+      <p>Blackjack and Texas Hold'em with friends, live from your phone, with virtual tokens and never real money.</p>
+      <p>Vue, Fastify, WebSocket, SQLite. <a href="https://devgoblin.fr/en/projets/blackstats">See the project</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://devgoblin.fr/en/projets/site-crowmate"><img src="./assets/projects/site-crowmate.webp" width="100%" alt="The CrowMate website, presenting the game Headless Hazard" /></a>
+      <h3>CrowMate website</h3>
+      <p>The website of our studio: the game Headless Hazard, the team and the devlogs.</p>
+      <p>Nuxt, TypeScript. <a href="https://devgoblin.fr/en/projets/site-crowmate">See the project</a></p>
+    </td>
+  </tr>
+</table>
 
-I'm part of **CrowMate**, a team of Epitech classmates building a game and its web ecosystem. When I'm not coding, I'm behind a lens capturing moments.
+**[See all my projects](https://devgoblin.fr/en/projets)**
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+## What I work with
 
-<img src="./assets/tag-freelance.svg" alt="DevGoblin freelance" />
+| | |
+| --- | --- |
+| **Languages** | TypeScript, JavaScript, Java, Python, C, C++, C#, Haskell, Bash |
+| **Front end** | Vue, Nuxt, React, Vite, Pinia |
+| **Back end** | Node.js, Fastify, Express, Hono, Next.js, Spring Boot, SQLite, PostgreSQL, MongoDB |
+| **Infrastructure** | Docker, Terraform, Proxmox, Coolify, Portainer, nginx, Linux |
+| **CI and tools** | GitHub Actions, Gitea Actions, Jenkins, SonarQube, Authentik, Git |
 
-**Sites that run. Servers that hold.** I take on freelance missions under the **DevGoblin** brand, from Barcelona or remotely:
-
-- **Websites and web apps**: showcase sites, intranets, e-commerce customisation
-- **Architecture and DevOps**: servers, Docker, CI/CD, self-hosting
-- **A bit of mobile**: PWA
-
-<a href="https://devgoblin.fr" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=DEVGOBLIN.FR&label=&color=ff7a3d&labelColor=111111&logo=firefoxbrowser&logoColor=111111&style=for-the-badge" height="38" alt="devgoblin.fr" />
-</a>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<img src="./assets/tag-stack.svg" alt="Tech stack" />
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=ts,js,c,cpp,haskell,bash&theme=light" height="44" alt="languages" />
-
-**Frontend and backend**
-
-<img src="https://skillicons.dev/icons?i=vue,nuxt,vite,nodejs,sqlite&theme=light" height="44" alt="web stack" />
-
-<img src="https://img.shields.io/badge/Pinia-c6f432?style=flat-square" alt="Pinia" />
-<img src="https://img.shields.io/badge/Fastify-c6f432?style=flat-square" alt="Fastify" />
-<img src="https://img.shields.io/badge/Hono-c6f432?style=flat-square" alt="Hono" />
-<img src="https://img.shields.io/badge/Drizzle%20ORM-c6f432?style=flat-square" alt="Drizzle ORM" />
-<img src="https://img.shields.io/badge/Dexie.js-c6f432?style=flat-square" alt="Dexie.js" />
-
-**Infrastructure and DevOps**
-
-<img src="https://skillicons.dev/icons?i=docker,linux,nginx,jenkins,github,git&theme=light" height="44" alt="devops stack" />
-
-<img src="https://img.shields.io/badge/Proxmox-ff7a3d?style=flat-square" alt="Proxmox" />
-<img src="https://img.shields.io/badge/Portainer-ff7a3d?style=flat-square" alt="Portainer" />
-<img src="https://img.shields.io/badge/Coolify-ff7a3d?style=flat-square" alt="Coolify" />
-<img src="https://img.shields.io/badge/Gitea%20Actions-ff7a3d?style=flat-square" alt="Gitea Actions" />
-<img src="https://img.shields.io/badge/SonarQube-ff7a3d?style=flat-square" alt="SonarQube" />
-<img src="https://img.shields.io/badge/Authentik-ff7a3d?style=flat-square" alt="Authentik" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=vscode,md,blender,unity&theme=light" height="44" alt="tools" />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<img src="./assets/tag-stats.svg" alt="Stats" />
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TPouch&show_icons=true&include_all_commits=true&count_private=true&bg_color=f4efe3&title_color=111111&text_color=111111&icon_color=ff7a3d&border_color=111111&border_radius=0&locale=en" height="170" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TPouch&layout=compact&langs_count=8&bg_color=f4efe3&title_color=111111&text_color=111111&border_color=111111&border_radius=0" height="170" alt="top languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=TPouch&mode=daily&background=F4EFE3&border=111111&stroke=111111&ring=ff7a3d&fire=ff7a3d&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=111111&dates=111111&border_radius=0" height="150" alt="streak" />
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<img src="./assets/tag-contact.svg" alt="Contact" />
-
-Open for a collaboration, a mission, or just to talk tech.
-
-<a href="https://devgoblin.fr" target="_blank"><img src="https://img.shields.io/static/v1?message=DEVGOBLIN&label=&color=ff7a3d&labelColor=111111&logo=firefoxbrowser&logoColor=111111&style=for-the-badge" height="38" alt="DevGoblin" /></a>
-<a href="https://www.linkedin.com/in/thibault-pouch-16a675223/" target="_blank"><img src="https://img.shields.io/static/v1?message=LINKEDIN&label=&color=c6f432&labelColor=111111&logo=linkedin&logoColor=111111&style=for-the-badge" height="38" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/iam.thibault_/" target="_blank"><img src="https://img.shields.io/static/v1?message=INSTAGRAM&label=&color=c6f432&labelColor=111111&logo=instagram&logoColor=111111&style=for-the-badge" height="38" alt="Instagram" /></a>
-<a href="mailto:thibault.pouch@epitech.eu" target="_blank"><img src="https://img.shields.io/static/v1?message=EMAIL&label=&color=c6f432&labelColor=111111&logo=maildotru&logoColor=111111&style=for-the-badge" height="38" alt="Email" /></a>
-
-<div align="center">
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<img src="https://raw.githubusercontent.com/boxofpandor/boxofpandor/output/snake.svg" alt="Snake animation" />
-
-`by Thibault Pouch, full-stack & DevOps developer`
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tpouch/Tpouch/output/snake-night.svg" />
+  <img src="https://raw.githubusercontent.com/Tpouch/Tpouch/output/snake-day.svg" width="100%" alt="A snake eating my GitHub contributions" />
+</picture>
