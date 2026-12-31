@@ -9,7 +9,7 @@
 
 I'm a full-stack and DevOps developer, in my 4th year at **Epitech**, in Barcelona this year. I like to take care of the whole journey: the code, the server and the launch.
 
-I freelance as **[DevGoblin](https://devgoblin.fr/en)**: websites and online shops, internal tools, hosting and deployment, for small businesses and startups. I also build a game with **CrowMate**, a team of Epitech classmates. When I'm not coding, I take photos or run a D&D table.
+I freelance under my own name, as **[DevGoblin by Thibault Pouch](https://devgoblin.fr/en)**: websites and online shops, internal tools, hosting and deployment, for small businesses and startups. I also build a game with **CrowMate**, a team of Epitech classmates. When I'm not coding, I take photos or run a D&D table.
 
 **[See my website](https://devgoblin.fr/en)** &nbsp;&nbsp; **[Book a call](https://cal.devgoblin.fr/tpouch/meet)** &nbsp;&nbsp; **[Write to me](mailto:contact@devgoblin.fr)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/thibault-pouch-16a675223)** &nbsp;&nbsp; **[Instagram](https://www.instagram.com/iam.thibault_/)**
 
